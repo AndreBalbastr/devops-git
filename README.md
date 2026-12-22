@@ -26,6 +26,6 @@ Este repositório foi criado com o objetivo de estudar e praticar os fundamentos
 
 ## Objetivo final
 
-Construir uma base sólida em controle de versão e desenvolver boas práticas de organização e colaboração, aplicando esses conhecimentos em projetos práticos na área de **Cloud e DevOps**.
+Construir uma base sólida em controle de versão e desenvolver boas práticas de organização e colaboração, aplicando esses conhecimentos em projetos práticos na área de **Cloud e DevOps**. Vou conseguir minha vaga em DevOps!!!
 
 Este repositório será atualizado conforme minha evolução nos estudos e a realização de novos exercícios.
