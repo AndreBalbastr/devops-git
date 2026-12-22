@@ -24,7 +24,7 @@ Este repositório foi criado com o objetivo de estudar e praticar os fundamentos
 - `git branch` — Gerenciar branches.
 - `git merge` — Integrar branches.
 
-## Objetivo final
+## Objetivo final adicionando conteudo remotamente
 
 Construir uma base sólida em controle de versão e desenvolver boas práticas de organização e colaboração, aplicando esses conhecimentos em projetos práticos na área de **Cloud e DevOps**.
 
